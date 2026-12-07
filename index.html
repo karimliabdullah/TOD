@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Кафе Вкус Мечты | Menu</title>
+    <title>Кафе «Вкус Мечты» | Меню</title>
     <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
     <script defer src="/_vercel/insights/script.js"></script>
     <script src="analytics.js"></script>
@@ -786,7 +786,7 @@
             </svg>
         </div>
 
-        <div class="brand-subtitle">Кафе • Доставка нашего вкуса</div>
+        <div class="brand-subtitle" data-i18n="subtitle">Кафе • Доставка нашего вкуса</div>
         <h1 id="restaurant-name">Вкус Мечты</h1>
 
         <!-- Language Switcher -->
@@ -837,7 +837,7 @@
         <div class="detail-sheet" id="detail-sheet">
             <div class="detail-image-wrapper" id="detail-image-wrapper">
                 <img id="detail-image" src="" alt="">
-                <button class="detail-close-btn" onclick="closeItemDetail()" aria-label="Close">&times;</button>
+                <button class="detail-close-btn" onclick="closeItemDetail()" aria-label="Закрыть" id="detail-close-btn">&times;</button>
             </div>
             <div class="detail-body">
                 <div class="detail-category" id="detail-category"></div>
@@ -851,7 +851,7 @@
                     <span class="detail-share-icon-circle">
                         <svg viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L7.04 9.81C6.5 9.31 5.79 9 5 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"/></svg>
                     </span>
-                    <span id="detail-share-label">Share</span>
+                    <span id="detail-share-label">Поделиться</span>
                 </button>
             </div>
         </div>
@@ -861,13 +861,13 @@
     <footer>
         <div class="footer-container">
             <div class="footer-brand">
-                <h3 class="footer-logo-title">Кафе «Вкус Мечты»</h3>
-                <p class="footer-tagline">Доставка нашего вкуса</p>
+                <h3 class="footer-logo-title" data-i18n="cafeName">Кафе «Вкус Мечты»</h3>
+                <p class="footer-tagline" data-i18n="tagline">Доставка нашего вкуса</p>
             </div>
             <div class="footer-contacts">
                 <div class="footer-item">
                     <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-                    <span>г. Югорск, ул. Островская, 2А</span>
+                    <span data-i18n="address">г. Югорск, ул. Островская, 2А</span>
                 </div>
                 <div class="footer-item">
                     <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
@@ -880,7 +880,7 @@
             </div>
         </div>
         <div class="footer-bottom">
-            &copy; Кафе «Вкус Мечты». Все права защищены.
+            &copy; <span data-i18n="rights">Кафе «Вкус Мечты». Все права защищены.</span>
         </div>
     </footer>
 
@@ -898,16 +898,16 @@
                 "category_az": "Soyuq Qəlyanaltılar",
                 "category_en": "Cold Appetizers",
                 "items": [
-                    { "name_ru": "Соленья ассорти", "name_az": "Turşu assortisi", "name_en": "Pickled Assortment", "description": "Огурцы, помидоры, капуста, чеснок, перец", "portion": "250 g", "price_rub": 350, "image": "images/solenya-assorti.jpeg" },
-                    { "name_ru": "Рулет из баклажанов", "name_az": "Badımcan ruleti", "name_en": "Eggplant Rolls", "description": "Баклажан, сырная начинка, грецкий орех, зелень", "portion": "150 g", "price_rub": 350, "image": "images/rulet-iz-baklazhanov.jpeg" },
-                    { "name_ru": "Зеленая тарелка", "name_az": "Göyərti boşqabı", "name_en": "Green Herb Platter", "description": "Петрушка, лук зеленый, укроп", "portion": "120 g", "price_rub": 180, "image": "images/zelenaya-tarelka.jpeg" },
-                    { "name_ru": "Фруктовое плато", "name_az": "Meyvə boşqabı", "name_en": "Fruit Platter", "description": "Сезонные фрукты", "portion": "800 g", "price_rub": 490, "image": "images/fruktovoe-plato.jpeg" },
-                    { "name_ru": "Помидоры Бакинские", "name_az": "Bakı pomidoru", "name_en": "Baku Tomatoes", "description": null, "portion": "180 g", "price_rub": 220, "image": "images/pomidory-bakinskie.jpeg" },
-                    { "name_ru": "Огурцы Бакинские", "name_az": "Bakı xiyarı", "name_en": "Baku Cucumbers", "description": null, "portion": "180 g", "price_rub": 220, "image": "images/ogurtsy-bakinskie.jpeg" },
-                    { "name_ru": "Лимон", "name_az": "Limon", "name_en": "Lemon", "description": null, "portion": "100 g", "price_rub": 80, "image": "images/limon.jpeg" },
-                    { "name_ru": "Довга", "name_az": "Dovğa", "name_en": "Dovga", "description": "Кисломолочный суп, травы, нут, рис, мука, яйцо", "portion_options": [{ "portion": "200 ml", "price_rub": 150 }, { "portion": "1 L", "price_rub": 750 }], "image": "images/dovga.jpeg" },
-                    { "name_ru": "Айран", "name_az": "Ayran", "name_en": "Ayran", "description": "Охлаждающий напиток на основе кефира", "portion_options": [{ "portion": "200 ml", "price_rub": 100 }, { "portion": "1 L", "price_rub": 350 }], "image": "images/ayran.jpeg" },
-                    { "name_ru": "Окрошка", "name_az": "Okroşka", "name_en": "Okroshka", "description": null, "portion_options": [{ "portion": "200 ml", "price_rub": 150 }, { "portion": "1 L", "price_rub": 400 }], "image": "images/okroshka.jpeg" }
+                    { "name_ru": "Соленья ассорти", "name_az": "Turşu assortisi", "name_en": "Pickled Assortment", "description_ru": "Огурцы, помидоры, капуста, чеснок, перец", "description_az": "Xiyar, pomidor, kələm, sarımsaq, bibər", "description_en": "Cucumbers, tomatoes, cabbage, garlic, pepper", "portion": "250 g", "price_rub": 350, "image": "images/solenya-assorti.jpeg" },
+                    { "name_ru": "Рулет из баклажанов", "name_az": "Badımcan ruleti", "name_en": "Eggplant Rolls", "description_ru": "Баклажан, сырная начинка, грецкий орех, зелень", "description_az": "Badımcan, pendir içliyi, qoz, göyərti", "description_en": "Eggplant, cheese filling, walnut, herbs", "portion": "150 g", "price_rub": 350, "image": "images/rulet-iz-baklazhanov.jpeg" },
+                    { "name_ru": "Зеленая тарелка", "name_az": "Göyərti boşqabı", "name_en": "Green Herb Platter", "description_ru": "Петрушка, лук зеленый, укроп", "description_az": "Cəfəri, göy soğan, şüyüd", "description_en": "Parsley, spring onion, dill", "portion": "120 g", "price_rub": 180, "image": "images/zelenaya-tarelka.jpeg" },
+                    { "name_ru": "Фруктовое плато", "name_az": "Meyvə boşqabı", "name_en": "Fruit Platter", "description_ru": "Сезонные фрукты", "description_az": "Mövsüm meyvələri", "description_en": "Seasonal fruits", "portion": "800 g", "price_rub": 490, "image": "images/fruktovoe-plato.jpeg" },
+                    { "name_ru": "Помидоры Бакинские", "name_az": "Bakı pomidoru", "name_en": "Baku Tomatoes", "portion": "180 g", "price_rub": 220, "image": "images/pomidory-bakinskie.jpeg" },
+                    { "name_ru": "Огурцы Бакинские", "name_az": "Bakı xiyarı", "name_en": "Baku Cucumbers", "portion": "180 g", "price_rub": 220, "image": "images/ogurtsy-bakinskie.jpeg" },
+                    { "name_ru": "Лимон", "name_az": "Limon", "name_en": "Lemon", "portion": "100 g", "price_rub": 80, "image": "images/limon.jpeg" },
+                    { "name_ru": "Довга", "name_az": "Dovğa", "name_en": "Dovga", "description_ru": "Кисломолочный суп, травы, нут, рис, мука, яйцо", "description_az": "Qatıq şorbası, göyərti, noxud, düyü, un, yumurta", "description_en": "Yogurt soup, herbs, chickpeas, rice, flour, egg", "portion_options": [{ "portion": "200 ml", "price_rub": 150 }, { "portion": "1 L", "price_rub": 750 }], "image": "images/dovga.jpeg" },
+                    { "name_ru": "Айран", "name_az": "Ayran", "name_en": "Ayran", "description_ru": "Охлаждающий напиток на основе кефира", "description_az": "Kefir əsaslı sərinləşdirici içki", "description_en": "Refreshing kefir-based drink", "portion_options": [{ "portion": "200 ml", "price_rub": 100 }, { "portion": "1 L", "price_rub": 350 }], "image": "images/ayran.jpeg" },
+                    { "name_ru": "Окрошка", "name_az": "Okroşka", "name_en": "Okroshka", "portion_options": [{ "portion": "200 ml", "price_rub": 150 }, { "portion": "1 L", "price_rub": 400 }], "image": "images/okroshka.jpeg" }
                 ]
             },
             "salads": {
@@ -916,10 +916,10 @@
                 "category_az": "Salatlar",
                 "category_en": "Salads",
                 "items": [
-                    { "name_ru": "Салат «Чобан»", "name_az": "Çoban salatı", "name_en": "Choban Salad", "description": "Помидор, огурец, красный лук, зелень ассорти, оливковое масло", "portion": "200 g", "price_rub": 330, "image": "images/salat-choban.jpeg" },
-                    { "name_ru": "Салат «Мангал»", "name_az": "Manqal salatı", "name_en": "Mangal Salad", "description": "Красный перец, баклажан, помидор, чеснок, оливковое масло", "portion": "200 g", "price_rub": 340, "image": "images/salat-mangal.jpeg" },
-                    { "name_ru": "Оливье", "name_az": "Olivye salatı", "name_en": "Olivier Salad", "description": "Филе куриное, морковь, яйца, картофель отварной, горох зеленый, свежие огурцы, укроп", "portion": "200 g", "price_rub": 290, "image": "images/salat-olivye.jpeg" },
-                    { "name_ru": "Мечта", "name_az": "Xəyal salatı", "name_en": "Mechta Salad", "description": "Красная фасоль, белая фасоль, кукуруза, куриное филе, укроп, зеленый лук, майонез", "portion": "200 g", "price_rub": 350, "image": "images/salat-mechta.jpeg" }
+                    { "name_ru": "Салат «Чобан»", "name_az": "Çoban salatı", "name_en": "Choban Salad", "description_ru": "Помидор, огурец, красный лук, зелень ассорти, оливковое масло", "description_az": "Pomidor, xiyar, qırmızı soğan, müxtəlif göyərti, zeytun yağı", "description_en": "Tomato, cucumber, red onion, mixed herbs, olive oil", "portion": "200 g", "price_rub": 330, "image": "images/salat-choban.jpeg" },
+                    { "name_ru": "Салат «Мангал»", "name_az": "Manqal salatı", "name_en": "Mangal Salad", "description_ru": "Красный перец, баклажан, помидор, чеснок, оливковое масло", "description_az": "Qırmızı bibər, badımcan, pomidor, sarımsaq, zeytun yağı", "description_en": "Red pepper, eggplant, tomato, garlic, olive oil", "portion": "200 g", "price_rub": 340, "image": "images/salat-mangal.jpeg" },
+                    { "name_ru": "Оливье", "name_az": "Olivye salatı", "name_en": "Olivier Salad", "description_ru": "Филе куриное, морковь, яйца, картофель отварной, горох зеленый, свежие огурцы, укроп", "description_az": "Toyuq filesi, yerkökü, yumurta, qaynadılmış kartof, yaşıl noxud, təzə xiyar, şüyüd", "description_en": "Chicken fillet, carrot, eggs, boiled potato, green peas, fresh cucumber, dill", "portion": "200 g", "price_rub": 290, "image": "images/salat-olivye.jpeg" },
+                    { "name_ru": "Мечта", "name_az": "Xəyal salatı", "name_en": "Mechta Salad", "description_ru": "Красная фасоль, белая фасоль, кукуруза, куриное филе, укроп, зеленый лук, майонез", "description_az": "Qırmızı lobya, ağ lobya, qarğıdalı, toyuq filesi, şüyüd, göy soğan, mayonez", "description_en": "Red beans, white beans, corn, chicken fillet, dill, spring onion, mayonnaise", "portion": "200 g", "price_rub": 350, "image": "images/salat-mechta.jpeg" }
                 ]
             },
             "hot_appetizers": {
@@ -928,9 +928,9 @@
                 "category_az": "İsti Qəlyanaltılar",
                 "category_en": "Hot Appetizers",
                 "items": [
-                    { "name_ru": "Гутаб с мясом/сыром/зеленью", "name_az": "Ət / pendir / göyərti qutabı", "name_en": "Qutab with Meat or Cheese and Greens", "description": null, "portion": "2 pcs", "price_rub": 290, "image": "images/gutab.jpeg" },
-                    { "name_ru": "Бюрек", "name_az": "Börək", "name_en": "Borek", "description": "Лаваш, лук, куриное мясо, говядина, перец, помидор, грец-орех, сыр, соус", "portion": "250 g", "price_rub": 300, "image": "images/byurek.jpeg" },
-                    { "name_ru": "Пирог", "name_az": "Piroq", "name_en": "Pie", "description": "Куриное мясо, картошка, лук, зелень", "portion": "1 slice", "price_rub": 300, "image": "images/pirog.jpeg" }
+                    { "name_ru": "Гутаб с мясом/сыром/зеленью", "name_az": "Ət / pendir / göyərti qutabı", "name_en": "Qutab with Meat / Cheese / Greens", "portion": "2 pcs", "price_rub": 290, "image": "images/gutab.jpeg" },
+                    { "name_ru": "Бюрек", "name_az": "Börək", "name_en": "Borek", "description_ru": "Лаваш, лук, куриное мясо, говядина, перец, помидор, грецкий орех, сыр, соус", "description_az": "Lavaş, soğan, toyuq əti, mal əti, bibər, pomidor, qoz, pendir, sous", "description_en": "Lavash, onion, chicken, beef, pepper, tomato, walnut, cheese, sauce", "portion": "250 g", "price_rub": 300, "image": "images/byurek.jpeg" },
+                    { "name_ru": "Пирог", "name_az": "Piroq", "name_en": "Pie", "description_ru": "Куриное мясо, картошка, лук, зелень", "description_az": "Toyuq əti, kartof, soğan, göyərti", "description_en": "Chicken, potato, onion, herbs", "portion": "1 slice", "price_rub": 300, "image": "images/pirog.jpeg" }
                 ]
             },
             "soups": {
@@ -939,10 +939,10 @@
                 "category_az": "Şorbalar",
                 "category_en": "Soups",
                 "items": [
-                    { "name_ru": "Кюфта", "name_az": "Küftə", "name_en": "Kufta", "description": "Говядина, картофель, нут, лук, мята", "portion": "350 g", "price_rub": 480, "image": "images/kyufta.jpeg" },
-                    { "name_ru": "Дюшбара", "name_az": "Düşbərə", "name_en": "Dushbara", "description": "Пресное тесто с мясной начинкой в мясном бульоне", "portion": "300 g", "price_rub": 350, "image": "images/dyushbara.jpeg" },
-                    { "name_ru": "Красная чечевица", "name_az": "Mərcimək şorbası", "name_en": "Red Lentil Soup", "description": "Чечевица, лук, морковь, картофель, куриное мясо, мята", "portion": "300 g", "price_rub": 250, "image": "images/krasnaya-chechevitsa.jpeg" },
-                    { "name_ru": "Аришта", "name_az": "Əriştə", "name_en": "Arishta", "description": "Домашняя лапша, фасоль, лук, альча", "portion": "300 g", "price_rub": 250, "image": "images/arishta.jpeg" }
+                    { "name_ru": "Кюфта", "name_az": "Küftə", "name_en": "Kufta", "description_ru": "Говядина, картофель, нут, лук, мята", "description_az": "Mal əti, kartof, noxud, soğan, nanə", "description_en": "Beef, potato, chickpeas, onion, mint", "portion": "350 g", "price_rub": 480, "image": "images/kyufta.jpeg" },
+                    { "name_ru": "Дюшбара", "name_az": "Düşbərə", "name_en": "Dushbara", "description_ru": "Пресное тесто с мясной начинкой в мясном бульоне", "description_az": "Ət bulyonunda ət içlikli xəmir", "description_en": "Meat-filled unleavened dumplings in meat broth", "portion": "300 g", "price_rub": 350, "image": "images/dyushbara.jpeg" },
+                    { "name_ru": "Красная чечевица", "name_az": "Mərcimək şorbası", "name_en": "Red Lentil Soup", "description_ru": "Чечевица, лук, морковь, картофель, куриное мясо, мята", "description_az": "Mərcimək, soğan, yerkökü, kartof, toyuq əti, nanə", "description_en": "Lentils, onion, carrot, potato, chicken, mint", "portion": "300 g", "price_rub": 250, "image": "images/krasnaya-chechevitsa.jpeg" },
+                    { "name_ru": "Аришта", "name_az": "Əriştə", "name_en": "Arishta", "description_ru": "Домашняя лапша, фасоль, лук, альча", "description_az": "Ev əriştəsi, lobya, soğan, alça", "description_en": "Homemade noodles, beans, onion, cherry plum", "portion": "300 g", "price_rub": 250, "image": "images/arishta.jpeg" }
                 ]
             },
             "hot_dishes": {
@@ -951,17 +951,17 @@
                 "category_az": "İsti Yeməklər",
                 "category_en": "Hot Main Courses",
                 "items": [
-                    { "name_ru": "Хинкали", "name_az": "Xingal", "name_en": "Khingali", "description": "Тесто, лук, фарш, соус", "portion": "1 pc", "price_rub": 140, "image": "images/khingali.jpeg" },
-                    { "name_ru": "Бозбаш", "name_az": "Bozbaş", "name_en": "Bozbash", "description": "Говядина, картофель, нуд", "portion": "350 g", "price_rub": 480, "image": "images/bozbash.jpeg" },
-                    { "name_ru": "Шапалак", "name_az": "Şapalaq", "name_en": "Shapalak", "description": "Антрикот говяжий, овощной шолен", "portion": "350 g", "price_rub": 600, "image": "images/shapalak.jpeg" },
-                    { "name_ru": "Долма с виноградными листьями", "name_az": "Yarpaq dolması", "name_en": "Grape Leaf Dolma", "description": "Мясо баранины, говядина, рис, виноградные листья. Подается с чесночным соусом", "portion": "250 g", "price_rub": 500, "image": "images/dolma-vinogradnye-listya.jpeg" },
-                    { "name_ru": "Долма с капустой", "name_az": "Kələm dolması", "name_en": "Cabbage Dolma", "description": "Говядина, капустные листья, рис, помидор, зелень", "portion": "250 g", "price_rub": 460, "image": "images/dolma-kapusta.jpeg" },
-                    { "name_ru": "Долма «3 сестры»", "name_az": "Üç bacı dolması", "name_en": "Three Sisters Dolma", "description": "Баклажан, помидоры, перец, говядина, базелик", "portion": "350 g", "price_rub": 400, "image": "images/dolma-3-sestry.jpeg" },
-                    { "name_ru": "Плов Азербайджанский", "name_az": "Azərbaycan plovu", "name_en": "Azerbaijani Plov", "description": "Мясо говядины, курица, чернослив, изюм, рис, лук репчатый", "portion": "350 g", "price_rub": 450, "image": "images/plov-azerbaydzhanskiy.jpeg" },
-                    { "name_ru": "Лаванги рыба", "name_az": "Balıq ləvəngisi", "name_en": "Fish Lavangi", "description": null, "portion": "1000 g", "price_rub": 1200, "image": "images/lavangi-ryba.jpeg" },
-                    { "name_ru": "Лаванги курица", "name_az": "Toyuq ləvəngisi", "name_en": "Chicken Lavangi", "description": null, "portion": "1000 g", "price_rub": 1100, "image": "images/lavangi-kuritsa.jpeg" },
-                    { "name_ru": "Лаванги рулет куринный", "name_az": "Toyuq ləvəngi ruleti", "name_en": "Chicken Lavangi Roll", "description": null, "portion": "100 g", "price_rub": 150, "image": "images/lavangi-rulet-kurinyy.jpeg" },
-                    { "name_ru": "Шах плов", "name_az": "Şah plov", "name_en": "Shah Plov", "description": "Лаваш, фарш говяжий, лук, курага, чернослив, каштан", "portion": "350 g", "price_rub": 430, "image": "images/shakh-plov.jpeg" }
+                    { "name_ru": "Хинкали", "name_az": "Xingal", "name_en": "Khingali", "description_ru": "Тесто, лук, фарш, соус", "description_az": "Xəmir, soğan, qiymə, sous", "description_en": "Dough, onion, minced meat, sauce", "portion": "1 pc", "price_rub": 140, "image": "images/khingali.jpeg" },
+                    { "name_ru": "Бозбаш", "name_az": "Bozbaş", "name_en": "Bozbash", "description_ru": "Говядина, картофель, нут", "description_az": "Mal əti, kartof, noxud", "description_en": "Beef, potato, chickpeas", "portion": "350 g", "price_rub": 480, "image": "images/bozbash.jpeg" },
+                    { "name_ru": "Шапалак", "name_az": "Şapalaq", "name_en": "Shapalak", "description_ru": "Антрикот говяжий, овощной шолен", "description_az": "Mal əti antrikotu, tərəvəz qarniri", "description_en": "Beef entrecôte, vegetable garnish", "portion": "350 g", "price_rub": 600, "image": "images/shapalak.jpeg" },
+                    { "name_ru": "Долма с виноградными листьями", "name_az": "Yarpaq dolması", "name_en": "Grape Leaf Dolma", "description_ru": "Мясо баранины, говядина, рис, виноградные листья. Подается с чесночным соусом", "description_az": "Qoyun əti, mal əti, düyü, üzüm yarpağı. Sarımsaqlı sousla verilir", "description_en": "Lamb, beef, rice, grape leaves. Served with garlic sauce", "portion": "250 g", "price_rub": 500, "image": "images/dolma-vinogradnye-listya.jpeg" },
+                    { "name_ru": "Долма с капустой", "name_az": "Kələm dolması", "name_en": "Cabbage Dolma", "description_ru": "Говядина, капустные листья, рис, помидор, зелень", "description_az": "Mal əti, kələm yarpağı, düyü, pomidor, göyərti", "description_en": "Beef, cabbage leaves, rice, tomato, herbs", "portion": "250 g", "price_rub": 460, "image": "images/dolma-kapusta.jpeg" },
+                    { "name_ru": "Долма «3 сестры»", "name_az": "Üç bacı dolması", "name_en": "Three Sisters Dolma", "description_ru": "Баклажан, помидоры, перец, говядина, базилик", "description_az": "Badımcan, pomidor, bibər, mal əti, reyhan", "description_en": "Eggplant, tomatoes, pepper, beef, basil", "portion": "350 g", "price_rub": 400, "image": "images/dolma-3-sestry.jpeg" },
+                    { "name_ru": "Плов Азербайджанский", "name_az": "Azərbaycan plovu", "name_en": "Azerbaijani Plov", "description_ru": "Мясо говядины, курица, чернослив, изюм, рис, лук репчатый", "description_az": "Mal əti, toyuq, qara gavalı qurusu, kişmiş, düyü, soğan", "description_en": "Beef, chicken, prunes, raisins, rice, onion", "portion": "350 g", "price_rub": 450, "image": "images/plov-azerbaydzhanskiy.jpeg" },
+                    { "name_ru": "Лаванги рыба", "name_az": "Balıq ləvəngisi", "name_en": "Fish Lavangi", "portion": "1000 g", "price_rub": 1200, "image": "images/lavangi-ryba.jpeg" },
+                    { "name_ru": "Лаванги курица", "name_az": "Toyuq ləvəngisi", "name_en": "Chicken Lavangi", "portion": "1000 g", "price_rub": 1100, "image": "images/lavangi-kuritsa.jpeg" },
+                    { "name_ru": "Лаванги рулет куриный", "name_az": "Toyuq ləvəngi ruleti", "name_en": "Chicken Lavangi Roll", "portion": "100 g", "price_rub": 150, "image": "images/lavangi-rulet-kurinyy.jpeg" },
+                    { "name_ru": "Шах плов", "name_az": "Şah plov", "name_en": "Shah Plov", "description_ru": "Лаваш, фарш говяжий, лук, курага, чернослив, каштан", "description_az": "Lavaş, mal əti qiyməsi, soğan, quru ərik, qara gavalı qurusu, şabalıd", "description_en": "Lavash, minced beef, onion, dried apricots, prunes, chestnut", "portion": "350 g", "price_rub": 430, "image": "images/shakh-plov.jpeg" }
                 ]
             },
             "sauces": {
@@ -1018,6 +1018,50 @@
             az: "Yemək və ya içki axtarın...",
             en: "Type a dish or drink..."
         };
+
+        // Fixed page text; elements opt in with data-i18n="key".
+        const uiText = {
+            ru: {
+                pageTitle: "Кафе «Вкус Мечты» | Меню",
+                subtitle: "Кафе • Доставка нашего вкуса",
+                cafeName: "Кафе «Вкус Мечты»",
+                tagline: "Доставка нашего вкуса",
+                address: "г. Югорск, ул. Островская, 2А",
+                rights: "Кафе «Вкус Мечты». Все права защищены.",
+                close: "Закрыть"
+            },
+            az: {
+                pageTitle: "«Xəyal Dadı» kafesi | Menyu",
+                subtitle: "Kafe • Dadımızın çatdırılması",
+                cafeName: "«Xəyal Dadı» kafesi",
+                tagline: "Dadımızın çatdırılması",
+                address: "Yuqorsk ş., Ostrovskaya küç., 2A",
+                rights: "«Xəyal Dadı» kafesi. Bütün hüquqlar qorunur.",
+                close: "Bağla"
+            },
+            en: {
+                pageTitle: "Taste of Dream Café | Menu",
+                subtitle: "Café • Our taste, delivered",
+                cafeName: "Taste of Dream Café",
+                tagline: "Our taste, delivered",
+                address: "2A Ostrovskaya St., Yugorsk",
+                rights: "Taste of Dream Café. All rights reserved.",
+                close: "Close"
+            }
+        };
+
+        // Portions are stored as "<amount> <unit>" with English unit keys.
+        const unitNames = {
+            ru: { g: "г", ml: "мл", L: "л", pc: "шт.", pcs: "шт.", slice: "кусок", cup: "чашка" },
+            az: { g: "q", ml: "ml", L: "l", pc: "ədəd", pcs: "ədəd", slice: "dilim", cup: "fincan" },
+            en: { g: "g", ml: "ml", L: "L", pc: "pc", pcs: "pcs", slice: "slice", cup: "cup" }
+        };
+
+        function formatPortion(portion) {
+            const [amount, unit] = portion.split(' ');
+            const number = currentLang === 'en' ? amount : amount.replace('.', ',');
+            return `${number} ${unitNames[currentLang][unit] || unit}`;
+        }
 
         let currentLang = 'ru';
         let activeMainCat = 'food';
@@ -1104,7 +1148,8 @@
 
         function getSearchableText(item) {
             return normalizeText(
-                [item.name_ru, item.name_az, item.name_en, item.description].filter(Boolean).join(' ')
+                [item.name_ru, item.name_az, item.name_en,
+                    item.description_ru, item.description_az, item.description_en].filter(Boolean).join(' ')
             );
         }
 
@@ -1167,7 +1212,7 @@
                     itemDiv.className = 'menu-item';
 
                     const itemName = item[`name_${currentLang}`] || item.name_ru;
-                    const desc = item.description;
+                    const desc = item[`description_${currentLang}`];
 
                     let imageContent = item.image ? `
                         <div class="item-image-wrapper">
@@ -1189,14 +1234,14 @@
                     if (item.portion_options && item.portion_options.length > 0) {
                         let optionsHtml = item.portion_options.map(opt => `
                             <div class="option-chip">
-                                <span class="opt-portion">${opt.portion}</span>
+                                <span class="opt-portion">${formatPortion(opt.portion)}</span>
                                 <span class="opt-price">${opt.price_rub} ₽</span>
                             </div>
                         `).join('');
 
                         footerContent = `<div class="portion-options-grid">${optionsHtml}</div>`;
                     } else if (item.portion) {
-                        footerContent = `<div class="item-footer"><span class="portion-badge">${item.portion}</span></div>`;
+                        footerContent = `<div class="item-footer"><span class="portion-badge">${formatPortion(item.portion)}</span></div>`;
                     }
 
                     itemDiv.innerHTML = imageContent + `<div class="item-body">${bodyContent}${footerContent}</div>`;
@@ -1222,6 +1267,13 @@
                 if (btn.textContent.toLowerCase() === lang) btn.classList.add('active');
             });
 
+            // lang also drives CSS uppercasing (Azerbaijani i → İ).
+            document.documentElement.lang = lang;
+            document.title = uiText[lang].pageTitle;
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                el.textContent = uiText[lang][el.dataset.i18n];
+            });
+            document.getElementById('detail-close-btn').setAttribute('aria-label', uiText[lang].close);
             document.getElementById('restaurant-name').textContent = restaurantNames[currentLang];
             document.getElementById('compact-brand').textContent = restaurantNames[currentLang];
             document.getElementById('search-input').placeholder = placeholders[currentLang];
@@ -1258,7 +1310,7 @@
             const item = currentDetailItem;
             const catData = menuData[currentDetailCatKey];
             const itemName = item[`name_${currentLang}`] || item.name_ru;
-            const desc = item.description;
+            const desc = item[`description_${currentLang}`];
             const catTitle = catData[`category_${currentLang}`] || catData.category_ru;
 
             const imgWrapper = document.getElementById('detail-image-wrapper');
@@ -1284,12 +1336,12 @@
             if (item.portion_options && item.portion_options.length > 0) {
                 portionsContainer.innerHTML = `<div class="portion-options-grid">${item.portion_options.map(opt => `
                     <div class="option-chip">
-                        <span class="opt-portion">${opt.portion}</span>
+                        <span class="opt-portion">${formatPortion(opt.portion)}</span>
                         <span class="opt-price">${opt.price_rub} ₽</span>
                     </div>
                 `).join('')}</div>`;
             } else if (item.portion) {
-                portionsContainer.innerHTML = `<span class="portion-badge">${item.portion}</span>`;
+                portionsContainer.innerHTML = `<span class="portion-badge">${formatPortion(item.portion)}</span>`;
             } else {
                 portionsContainer.innerHTML = '';
             }
