@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Кафе Вкус Мечты | Menu</title>
+    <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+    <script defer src="/_vercel/insights/script.js"></script>
+    <script src="analytics.js"></script>
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
@@ -1037,6 +1040,7 @@
         }
 
         function selectMainCat(catId) {
+            window.track?.('category_selected', { category: catId, level: 'main' });
             activeMainCat = catId;
             activeSubCat = 'all';
             renderMainPills();
@@ -1068,6 +1072,8 @@
         }
 
         function selectSubCat(subId) {
+            const category = subId === 'all' ? `${activeMainCat}: all` : menuData[subId].category_en;
+            window.track?.('category_selected', { category, level: 'sub' });
             activeSubCat = subId;
             renderSubPills();
             renderMenu();
@@ -1102,9 +1108,20 @@
             );
         }
 
+        let searchTrackTimer;
+
         function handleSearch(val) {
             searchQuery = normalizeText(val);
             renderMenu();
+
+            // Record the search once typing stops, not on every letter.
+            clearTimeout(searchTrackTimer);
+            const term = val.trim().toLowerCase().slice(0, 50);
+            if (term.length < 3) return;
+            searchTrackTimer = setTimeout(() => {
+                const results = document.querySelectorAll('#menu-container .menu-item').length;
+                window.track?.('menu_searched', { term, results });
+            }, 1200);
         }
 
         function renderMenu() {
@@ -1197,6 +1214,7 @@
         }
 
         function changeLang(lang) {
+            if (lang !== currentLang) window.track?.('language_changed', { language: lang });
             currentLang = lang;
             
             document.querySelectorAll('.lang-btn').forEach(btn => {
@@ -1220,7 +1238,13 @@
         let currentDetailCatKey = null;
         const shareLabels = { ru: "Поделиться", az: "Paylaş", en: "Share" };
 
+        // Dishes are reported by their Russian name, so one dish is one row in any language.
+        function itemProps(item, catKey) {
+            return { item: item.name_ru, category: menuData[catKey].category_en, language: currentLang };
+        }
+
         function openItemDetail(item, catKey) {
+            window.track?.('item_viewed', itemProps(item, catKey));
             currentDetailItem = item;
             currentDetailCatKey = catKey;
             renderDetailContent();
@@ -1286,6 +1310,7 @@
 
         function shareItem() {
             if (!currentDetailItem) return;
+            window.track?.('item_shared', itemProps(currentDetailItem, currentDetailCatKey));
             const itemName = currentDetailItem[`name_${currentLang}`] || currentDetailItem.name_ru;
             const shareData = {
                 title: itemName,
